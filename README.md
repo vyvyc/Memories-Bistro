@@ -1,18 +1,19 @@
 # Memories Bistro
 
-Static homepage concept for Memories Bistro in Torquay Devon.
+Static one-page website concept for Memories Bistro, 68 Fore Street, St Marychurch, Torquay.
 
 Live demo target: https://vyvyc.github.io/Memories-Bistro/
 
-## Source
+## Content Basis
 
-- Primary public source: https://www.englishriviera.co.uk/food-and-drink/by-location/torquay/1000?p=9
-- Public outreach email: memoriesbistro88@gmail.com
+- Official old website: address, phone, email, opening hours, menu highlights, business story, and images.
+- Food Standards Agency: FHRS 5 rating, inspected 2025-03-10.
+- English Riviera: tourism-directory context.
 
 ## Positioning
 
-Home-prepared food in a characterful Torquay room.
+Home-prepared evening bistro in a former coaching-inn setting, with Brixham fish, locally sourced meat, homemade sauces, and homemade puddings.
 
-## Observed Website Opportunity
+## Implementation
 
-no strong modern owned site evident from search/listing
+Plain HTML, CSS, and JavaScript. No build step is required.

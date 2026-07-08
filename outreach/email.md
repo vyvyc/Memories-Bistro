@@ -1,15 +1,14 @@
 To: memoriesbistro88@gmail.com
-Subject: A quick website idea for Memories Bistro
+Subject: A refreshed website idea for Memories Bistro
 
 Hi Memories Bistro team,
 
-I was looking at independent cafes and restaurants in Torquay and noticed that Memories Bistro appears to rely on tourism listing, and no strong modern owned site evident from search/listing. I made a short homepage concept that gives visitors a stronger first screen, clearer map/menu prompts, and a more polished mobile experience.
+I was looking at independent restaurants in Torquay and made a short refreshed homepage concept for Memories Bistro:
 
-I put together a quick one-page homepage concept here:
 https://vyvyc.github.io/Memories-Bistro/
 
-The idea is deliberately practical: a stronger mobile first impression, clear visitor directions, food or menu highlights, and a more polished page that can still stay simple to maintain. For a small business like yours, this kind of upgrade can usually be scoped around a focused EUR 1000 build rather than a large agency project.
+The page keeps the real details visitors need first: 68 Fore Street, evening opening hours, booking phone, email, dog-friendly and group-booking notes, the New Inn/St Marychurch story, menu highlights, and a draggable Google map. I also cross-checked the Food Hygiene Rating, which shows a 5 rating from 10 March 2025.
 
-If it is useful, I can adapt the concept with your real photos, current opening hours, menu details, and any booking or social links you prefer.
+The aim is a practical visitor page that looks more current on mobile while still keeping the character of the existing site. It can be adapted with your current photography, final menu, and preferred booking flow.
 
 Best,
