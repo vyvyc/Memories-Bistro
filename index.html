@@ -10,8 +10,8 @@
     <title>Memories Bistro | St Marychurch, Torquay</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23311512'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-size='30' font-family='Georgia' fill='%23f7efe1'%3EM%3C/text%3E%3C/svg%3E">
     <link rel="preload" href="assets/memories-exterior.jpg" as="image">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20260709-audit">
+    <script src="script.js?v=20260709-audit" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -216,13 +216,16 @@
             <figure class="map-card motion-card" data-reveal>
               <div class="map-embed">
                 <iframe
+                  data-map-frame
                   title="Interactive Google map preview for Memories Bistro in St Marychurch, Torquay"
                   src="https://www.google.com/maps?q=50.4832738,-3.5245873&amp;z=17&amp;output=embed"
                   loading="lazy"
+                  allowfullscreen
                   referrerpolicy="no-referrer-when-downgrade"
+                  aria-describedby="memories-map-caption"
                 ></iframe>
               </div>
-              <figcaption>
+              <figcaption id="memories-map-caption">
                 Drag or zoom the map to preview the area.
                 <a href="https://www.google.com/maps/search/?api=1&amp;query=Memories%20Bistro%2068%20Fore%20Street%20St%20Marychurch%20Torquay%20TQ1%204LX" target="_blank" rel="noopener">Open in Google Maps</a>
               </figcaption>

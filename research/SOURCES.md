@@ -26,7 +26,7 @@ Used for: tourism-context positioning and local visitor directory dependency.
 
 ## Local Assets
 
-Downloaded public images from the official old website:
+The current visible image files are generated/retouched commercial-style demo assets based on the researched bistro context and public source material:
 
 - `assets/memories-exterior.jpg`
 - `assets/memories-dining-room.jpg`
@@ -34,4 +34,4 @@ Downloaded public images from the official old website:
 - `assets/memories-gallery-2.jpg`
 - `assets/memories-gallery-3.jpg`
 
-These notes are for a speculative redesign demo. Confirm current menu, opening hours, photography permissions, and commercial use with the business before production use.
+These notes are for a speculative redesign demo. Confirm current menu, opening hours, photography permissions, generated-image approval, and commercial use with the business before production use.
